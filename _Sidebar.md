@@ -1,1 +1,1 @@
-sidebar
+![](https://sdk.bitmoji.com/render/panel/df69b324-1ce4-45ff-abba-df6ac247cb05-b0c09e19-45d9-4a84-87fb-8c9f26f749ee-v1.png?transparent=1&palette=1)
